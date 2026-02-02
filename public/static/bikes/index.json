@@ -1,0 +1,34 @@
+{
+    "bikes": [
+        {
+            "id":"001",
+            "name":"JAVA SILURO6-TOP 鱼雷7120",
+            "price":"¥4,999.00"
+        },
+        {
+            "id":"002",
+            "name":"GIANT TCR Advanced SL 0-DA",
+            "price":"¥80,800.00"
+        },
+        {
+            "id":"003",
+            "name":"Cervelo S5",
+            "price":"¥95,800.00"
+        },
+        {
+            "id":"004",
+            "name":"COLNAGO TT1 SDM3",
+            "price":"¥59,163.00"
+        },
+        {
+            "id":"005",
+            "name":"TREK Madone SLR 9 Gen 8 - Palomino",
+            "price":"¥99,800.00"
+        },
+        {
+            "id":"006",
+            "name":"SPECIALIZED S-Works Aethos 2",
+            "price":"¥102,990.00"
+        }
+    ]
+}
